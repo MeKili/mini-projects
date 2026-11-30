@@ -12,6 +12,7 @@ pytest). CI runs each project's checks on every push, so everything here stays g
 
 | Date | Project | Description |
 |---|---|---|
+| 2026-11-30 | [sliding-window-max](projects/2026-11-30-sliding-window-max) | Sliding window maximum using deque with O(n) time complexity |
 | 2026-11-28 | [astar](projects/2026-11-28-astar) | A* pathfinding algorithm with customizable heuristics and graph support |
 | 2026-11-25 | [naive-bayes](projects/2026-11-25-naive-bayes) | Gaussian Naive Bayes classifier for binary and multiclass classification |
 | 2026-11-23 | [graph-traversal](projects/2026-11-23-graph-traversal) | BFS and DFS graph traversal, path finding, and connected components |
