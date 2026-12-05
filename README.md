@@ -12,6 +12,7 @@ pytest). CI runs each project's checks on every push, so everything here stays g
 
 | Date | Project | Description |
 |---|---|---|
+| 2026-12-05 | [decision-tree](projects/2026-12-05-decision-tree) | Decision tree classifier with entropy-based information gain splitting |
 | 2026-12-02 | [bitset](projects/2026-12-02-bitset) | Space-efficient bit vector for set operations and membership testing |
 | 2026-11-30 | [sliding-window-max](projects/2026-11-30-sliding-window-max) | Sliding window maximum using deque with O(n) time complexity |
 | 2026-11-28 | [astar](projects/2026-11-28-astar) | A* pathfinding algorithm with customizable heuristics and graph support |
