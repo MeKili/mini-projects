@@ -12,6 +12,7 @@ pytest). CI runs each project's checks on every push, so everything here stays g
 
 | Date | Project | Description |
 |---|---|---|
+| 2026-12-12 | [coin-change](projects/2026-12-12-coin-change) | Minimum coin change solver with dynamic programming |
 | 2026-12-09 | [merge-intervals](projects/2026-12-09-merge-intervals) | Merge overlapping intervals with sorting and linear sweep |
 | 2026-12-07 | [minimum-spanning-tree](projects/2026-12-07-minimum-spanning-tree) | Minimum spanning tree using Kruskal's algorithm with Union-Find |
 | 2026-12-05 | [decision-tree](projects/2026-12-05-decision-tree) | Decision tree classifier with entropy-based information gain splitting |
