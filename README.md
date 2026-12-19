@@ -12,6 +12,7 @@ pytest). CI runs each project's checks on every push, so everything here stays g
 
 | Date | Project | Description |
 |---|---|---|
+| 2026-12-19 | [deque](projects/2026-12-19-deque) | Double-ended queue with O(1) push, pop, and peek on both ends |
 | 2026-12-16 | [majority-element](projects/2026-12-16-majority-element) | Boyer-Moore majority voting for finding dominant elements |
 | 2026-12-14 | [min-window-substring](projects/2026-12-14-min-window-substring) | Find minimum window substring containing all pattern characters |
 | 2026-12-12 | [coin-change](projects/2026-12-12-coin-change) | Minimum coin change solver with dynamic programming |
