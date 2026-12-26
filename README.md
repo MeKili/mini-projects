@@ -12,6 +12,7 @@ pytest). CI runs each project's checks on every push, so everything here stays g
 
 | Date | Project | Description |
 |---|---|---|
+| 2026-12-26 | [heap-sort](projects/2026-12-26-heap-sort) | Heap sort algorithm with guaranteed O(n log n) complexity |
 | 2026-12-23 | [max-subarray](projects/2026-12-23-max-subarray) | Maximum sum contiguous subarray using Kadane's algorithm |
 | 2026-12-21 | [merge-sort](projects/2026-12-21-merge-sort) | Stable divide-and-conquer sorting with guaranteed O(n log n) complexity |
 | 2026-12-19 | [deque](projects/2026-12-19-deque) | Double-ended queue with O(1) push, pop, and peek on both ends |
